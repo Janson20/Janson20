@@ -7,7 +7,7 @@
 ### 🧑‍💻 关于我
 
 *   💡 对 **Web开发**、**开源软件** 和 **有趣的技术** 充满兴趣。
-*   🌱 我目前正在学习 **Godot Engine**。
+*   🌱 我目前正在学习 **PyWebview**。
 *   🤝 我期待能在 **开源项目** 方面进行合作。
 *   📫 如何联系我：**janson20@qq.com**
 
@@ -50,8 +50,8 @@
 *最近正在……*
 *   ⭐ 如果觉得我的某个项目不错，欢迎去点个 Star！
 *   🔭 我正在开发的项目：**[BiliCommentBot](https://github.com/Janson20/BiliCommentBot)**
-*   🌱 我正在学习：**[Godot Engine](https://godotengine.org/)**
-*   💬 欢迎问我关于：**Python**
+*   🌱 我正在学习：**PyWebview**
+*   💬 欢迎问我关于：**Python**, **FMCL启动器**
 *   📝 我偶尔会在：**[哔哩哔哩](https://space.bilibili.com/661015875?spm_id_from=333.788.upinfo.head.click)** 发点视频
 
 ---
